@@ -1,0 +1,4 @@
+# nHenTai 命令行核心依赖（已在 Python 3.10.11 下实测验证）
+requests==2.34.2
+pymongo==4.18.3
+mongita==1.2.0
